@@ -1,0 +1,4 @@
+{
+    "command": "pytest",
+    "working_directory": "/home/kavia/workspace/code-generation/learning-dashboard-platform-344223-344237/linguaspeak_backend"
+}
